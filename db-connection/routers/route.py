@@ -17,7 +17,7 @@ async def update(id:str,data:database_pattern):
     collection_name.find_one_and_update({"_id":ObjectId(id)},{"$set":dict(data)})
 
 @router.delete("/{id}")
-async def delete_data(id:str):
+async def delete_data(id:str): 
     collection_name.find_one_and_delete({"_id":ObjectId(id)})
 
 

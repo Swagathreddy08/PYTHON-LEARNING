@@ -8,3 +8,4 @@ def indi_serial(todo)->dict:
     }
 def list_of_indi_serial(todos)->list:
     return[indi_serial(todo) for todo in todos]
+ 
